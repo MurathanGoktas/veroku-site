@@ -56,6 +56,10 @@ brand/                       logo files: veroku-logo.svg/.png (wordmark), veroku
 earendil-arsiv/              everything removed before publishing (not part of the site, gitignored)
 ```
 
+## After changing a style, script or text file
+
+Run `python3 sitetext.py` before committing (the editor's Save does it too). It stamps every page's links to `styles.css`, `i18n.js` and `script.js` with `?v=<stamp>`, and `i18n.js` asks for the `locales/*.json` files with the same stamp. GitHub Pages lets browsers keep those files for ten minutes; without a new stamp a visitor can get the new page with the old script, styles or text right after a publish.
+
 ## Menu
 
 The menu is written into every page's HTML (the same block in each). "Projeler" is not a link: it is a button that opens the list of projects under it (`data-submenu-toggle`, handled in `static/script.js`); a new project is one more link inside `#site-menu-projects`, on every page.
