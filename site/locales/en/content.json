@@ -163,6 +163,14 @@
     "message": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software. The agents read the company's own data, and every step that would change something comes to the chat for approval. Connections, the secret vault, models and security rules stay in the company's hands. We use it every day in our own company.",
     "context": "Projects page paragraph: explanation shown when the item is clicked"
   },
+  "projects.podcast": {
+    "message": "Podcast: a show about work as AI changes it.",
+    "context": "Projects page paragraph"
+  },
+  "projects.podcast.desc": {
+    "message": "We talk about how companies, teams and people live through the cognitive automation transformation: what works, where it gets hard, and what remains for people. We'll share the episodes here soon.",
+    "context": "Projects page paragraph: explanation shown when the item is clicked"
+  },
   "writing.heading": {
     "message": "Our Writing",
     "context": "Heading of the writing page"
