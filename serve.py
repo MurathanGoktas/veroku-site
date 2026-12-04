@@ -1,6 +1,6 @@
 """Local dev server for site/ that tells the browser not to cache anything.
 
-Also serves a text editor for the Mission, Values, Projects, Writing and Join Us
+Also serves a text editor for the Mission, Values, Takım, Podcast, Writing and Join Us
 pages at /_edit/ (this computer only): it reads and writes site-text.json and
 rebuilds the pages with sitetext.py. The editor is not part of site/, so it is never published.
 
@@ -92,7 +92,7 @@ if __name__ == "__main__":
     handler = functools.partial(NoCacheHandler, directory=str(SITE))
     with DualStackServer(("::", PORT), handler) as server:
         print(f"Serving {SITE} at http://localhost:{PORT} (no browser caching)")
-        print(f"Text editor for the Mission, Values, Projects, Writing and Join Us pages: http://localhost:{PORT}/_edit/")
+        print(f"Text editor for the Mission, Values, Takım, Podcast, Writing and Join Us pages: http://localhost:{PORT}/_edit/")
         try:
             server.serve_forever()
         except KeyboardInterrupt:

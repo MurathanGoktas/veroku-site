@@ -1,4 +1,4 @@
-"""Build the Mission, Values, Projects, Writing and Join Us pages from site-text.json.
+"""Build the Mission, Values, Takım, Podcast, Writing and Join Us pages from site-text.json.
 
 site-text.json holds the text of those pages in Turkish and English: a heading and
 items, each item with an optional explanation that opens when the item is clicked.
@@ -27,14 +27,16 @@ SECTIONS = {
     "mission": ("mission.heading", "mission.", "Mission page paragraph"),
     "values": ("values.heading.main", "values.list.", "Values page list item"),
     "principles": ("values.heading.ops", "values.principles.", "Values page, Operating Principles list item"),
-    "projects": ("projects.heading", "projects.", "Projects page paragraph"),
+    "takim": ("takim.heading", "takim.", "Takım page paragraph (Takım is the product's name, do not translate)"),
+    "podcast": ("podcast.heading", "podcast.", "Podcast page paragraph"),
     "writing": ("writing.heading", "writing.", "Writing page paragraph"),
     "join": ("join.heading", "join.", "Join Us page paragraph"),
 }
 # Pages that are a heading followed by paragraphs: section -> page file under site/.
 PARAGRAPH_PAGES = {
     "mission": "purpose/index.html",
-    "projects": "projects/index.html",
+    "takim": "takim/index.html",
+    "podcast": "podcast/index.html",
     "writing": "writing/index.html",
     "join": "join/index.html",
 }
@@ -42,7 +44,8 @@ HEADING_CONTEXT = {
     "mission": "Heading of the mission page",
     "values": "Values page main heading",
     "principles": "Values page second major heading",
-    "projects": "Heading of the projects page",
+    "takim": "Heading of the Takım page",
+    "podcast": "Heading of the podcast page",
     "writing": "Heading of the writing page",
     "join": "Heading of the join us page",
 }
@@ -234,4 +237,4 @@ def localize_pages():
 
 if __name__ == "__main__":
     build()
-    print("Built Mission, Values, Projects, Writing and Join Us from site-text.json; pages are in Turkish")
+    print("Built Mission, Values, Takım, Podcast, Writing and Join Us from site-text.json; pages are in Turkish")
