@@ -155,9 +155,13 @@
     "message": "Our Projects",
     "context": "Heading of the projects page"
   },
-  "projects.soon": {
-    "message": "We'll share the projects we're working on here soon.",
+  "projects.takim": {
+    "message": "Takım: a platform for a company's digital employees.",
     "context": "Projects page paragraph"
+  },
+  "projects.takim.desc": {
+    "message": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software. The agents read the company's own data, and every step that would change something comes to the chat for approval. Connections, the secret vault, models and security rules stay in the company's hands. We use it every day in our own company.",
+    "context": "Projects page paragraph: explanation shown when the item is clicked"
   },
   "writing.heading": {
     "message": "Our Writing",
