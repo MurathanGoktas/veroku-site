@@ -135,11 +135,18 @@
     },
     "items": [
       {
-        "id": "soon",
-        "tr": "Üzerinde çalıştığımız projeleri yakında burada paylaşacağız.",
-        "en": "We'll share the projects we're working on here soon.",
-        "desc_tr": "",
-        "desc_en": ""
+        "id": "takim",
+        "tr": "Takım: şirketin dijital çalışanları için bir platform.",
+        "en": "Takım: a platform for a company's digital employees.",
+        "desc_tr": "Takım, her biri bir işten sorumlu yapay zekâ ajanlarını tek panelde toplar: sipariş, depo, mağaza, müşteri hizmetleri, yazılım. Ajanlar şirketin kendi verisini okur; bir şeyi değiştirecekleri her adımı sohbette onaya sunar. Bağlantılar, şifre kasası, modeller ve güvenlik kuralları şirketin elinde kalır. Kendi şirketimizde her gün kullanıyoruz.",
+        "desc_en": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software. The agents read the company's own data, and every step that would change something comes to the chat for approval. Connections, the secret vault, models and security rules stay in the company's hands. We use it every day in our own company."
+      },
+      {
+        "id": "podcast",
+        "tr": "Podcast: yapay zekâyla değişen işi konuştuğumuz bir yayın.",
+        "en": "Podcast: a show about work as AI changes it.",
+        "desc_tr": "Şirketlerin, ekiplerin ve insanların bilişsel otomasyon dönüşümünü nasıl yaşadığını konuşuyoruz: ne işe yarıyor, nerede zorlanılıyor, insana ne kalıyor. Bölümleri yakında burada paylaşacağız.",
+        "desc_en": "We talk about how companies, teams and people live through the cognitive automation transformation: what works, where it gets hard, and what remains for people. We'll share the episodes here soon."
       }
     ]
   },
