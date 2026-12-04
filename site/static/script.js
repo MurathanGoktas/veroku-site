@@ -94,6 +94,17 @@ window.__earendilUiRuntime = window.__earendilUiRuntime || {};
     scheduleMenuOverlapBackdropUpdate(menu);
   }
 
+  // A menu item that is not a link: it opens the list under it (Projects → its
+  // projects). The list is the element its aria-controls names.
+  function setSubmenuExpanded(menu, toggle, isOpen) {
+    var panel = document.getElementById(toggle.getAttribute('aria-controls'));
+    if (!panel) return;
+    panel.hidden = !isOpen;
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    updateMenuOverlapBackdrop(menu);
+    scheduleMenuOverlapBackdropUpdate(menu);
+  }
+
   function initSiteMenu() {
     var menu = document.querySelector('[data-site-menu]');
     if (!menu) return;
@@ -126,6 +137,14 @@ window.__earendilUiRuntime = window.__earendilUiRuntime || {};
         });
       }
 
+      menu.querySelectorAll('[data-submenu-toggle]').forEach(function(toggle) {
+        if (toggle.dataset.submenuBound) return;
+        toggle.dataset.submenuBound = 'true';
+        toggle.addEventListener('click', function() {
+          setSubmenuExpanded(menu, toggle, toggle.getAttribute('aria-expanded') !== 'true');
+        });
+      });
+
       menu.querySelectorAll('.menu-links a').forEach(function(link) {
         if (link.dataset.mobileCloseBound) return;
         link.dataset.mobileCloseBound = 'true';
@@ -149,7 +168,7 @@ window.__earendilUiRuntime = window.__earendilUiRuntime || {};
 
           if (event.key !== 'Tab') return;
           var focusable = Array.prototype.slice.call(
-            navMenu.querySelectorAll('.menu-trigger-toggle, .menu-links a')
+            navMenu.querySelectorAll('.menu-trigger-toggle, .menu-links a, .menu-links button')
           ).filter(function(element) {
             return !element.hidden && element.getClientRects().length > 0;
           });

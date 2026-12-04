@@ -7,9 +7,13 @@
     "message": "Values",
     "context": "Page title for the values page shown in the browser tab and as the visually-hidden heading"
   },
-  "page.projects.title": {
-    "message": "Projects",
-    "context": "Page title for the projects page shown in the browser tab and as the visually-hidden heading"
+  "page.takim.title": {
+    "message": "Takım",
+    "context": "Page title for the Takım page shown in the browser tab and as the visually-hidden heading"
+  },
+  "page.podcast.title": {
+    "message": "Podcast",
+    "context": "Page title for the Podcast page shown in the browser tab and as the visually-hidden heading"
   },
   "page.writing.title": {
     "message": "Writing",
@@ -151,25 +155,45 @@
     "message": "However advanced automation becomes, people always set the direction and judge the results. Machines suggest and speed up the work; people make the final call and own it. Every system we build keeps people in control and stays transparent.",
     "context": "Values page, Operating Principles list item: explanation shown when the item is clicked"
   },
-  "projects.heading": {
-    "message": "Our Projects",
-    "context": "Heading of the projects page"
+  "takim.heading": {
+    "message": "Takım",
+    "context": "Heading of the Takım page"
   },
-  "projects.takim": {
-    "message": "Takım: a platform for a company's digital employees.",
-    "context": "Projects page paragraph"
+  "takim.what": {
+    "message": "A platform for a company's digital employees.",
+    "context": "Takım page paragraph (Takım is the product's name, do not translate)"
   },
-  "projects.takim.desc": {
-    "message": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software. The agents read the company's own data, and every step that would change something comes to the chat for approval. Connections, the secret vault, models and security rules stay in the company's hands. We use it every day in our own company.",
-    "context": "Projects page paragraph: explanation shown when the item is clicked"
+  "takim.panel": {
+    "message": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software.",
+    "context": "Takım page paragraph (Takım is the product's name, do not translate)"
   },
-  "projects.podcast": {
-    "message": "Podcast: a show about work as AI changes it.",
-    "context": "Projects page paragraph"
+  "takim.approval": {
+    "message": "The agents read the company's own data, and every step that would change something comes to the chat for approval.",
+    "context": "Takım page paragraph (Takım is the product's name, do not translate)"
   },
-  "projects.podcast.desc": {
-    "message": "We talk about how companies, teams and people live through the cognitive automation transformation: what works, where it gets hard, and what remains for people. We'll share the episodes here soon.",
-    "context": "Projects page paragraph: explanation shown when the item is clicked"
+  "takim.control": {
+    "message": "Connections, the secret vault, models and security rules stay in the company's hands.",
+    "context": "Takım page paragraph (Takım is the product's name, do not translate)"
+  },
+  "takim.own": {
+    "message": "We use it every day in our own company.",
+    "context": "Takım page paragraph (Takım is the product's name, do not translate)"
+  },
+  "podcast.heading": {
+    "message": "Podcast",
+    "context": "Heading of the podcast page"
+  },
+  "podcast.what": {
+    "message": "A show about work as AI changes it.",
+    "context": "Podcast page paragraph"
+  },
+  "podcast.about": {
+    "message": "We talk about how companies, teams and people live through the cognitive automation transformation: what works, where it gets hard, and what remains for people.",
+    "context": "Podcast page paragraph"
+  },
+  "podcast.soon": {
+    "message": "We'll share the episodes here soon.",
+    "context": "Podcast page paragraph"
   },
   "writing.heading": {
     "message": "Our Writing",

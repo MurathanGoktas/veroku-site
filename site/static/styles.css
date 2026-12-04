@@ -695,6 +695,41 @@ body:not(.theme-night) .top-nav.is-open .menu-trigger-toggle {
   margin-top: 12px;
 }
 
+/* A menu item that opens a list under it instead of going to a page
+   (Projects). It is a button that looks like the links around it; the mark
+   in front says whether its list is open. */
+button.nav-link {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-link--toggle::before {
+  content: "+";
+  display: inline-block;
+  width: 1ch;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.nav-link--toggle[aria-expanded="true"]::before {
+  content: "\2212";
+}
+
+.menu-sublinks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  padding-inline-end: 2ch;
+}
+
+.menu-sublinks[hidden] {
+  display: none;
+}
+
 .nav-link {
   font-family: var(--mono-font);
   font-size: var(--text-ui);
@@ -1971,6 +2006,12 @@ body:not(.theme-night) .page--values .disclosure-summary::after {
     position: absolute;
     inset-inline-end: calc(100% + 6px);
     pointer-events: none;
+  }
+
+  .top-nav .menu-sublinks {
+    position: relative;
+    z-index: 1;
+    gap: 8px;
   }
 
   .menu-trigger-toggle:focus-visible,

@@ -34,7 +34,9 @@ site/
   index.html                 home (slogan)
   purpose/                   Mission page (nav label "Mission" / "Misyon")
   values/                    Values and Operating Principles
-  projects/                  Projects (placeholder text for now)
+  takim/                     Takım, our platform (the one project under "Projects" in the menu)
+  podcast/                   Podcast
+  projects/                  old address: sends the visitor on to /takim/
   writing/                   Writing (placeholder text for now)
   join/                      Join Us (placeholder text for now)
   404.html                   not-found page
@@ -54,15 +56,19 @@ brand/                       logo files: veroku-logo.svg/.png (wordmark), veroku
 earendil-arsiv/              everything removed before publishing (not part of the site, gitignored)
 ```
 
+## Menu
+
+The menu is written into every page's HTML (the same block in each). "Projeler" is not a link: it is a button that opens the list of projects under it (`data-submenu-toggle`, handled in `static/script.js`); a new project is one more link inside `#site-menu-projects`, on every page.
+
 ## Editing the page text
 
-The text of the Mission, Values (with Operating Principles), Projects, Writing and Join Us pages lives in `site-text.json` (Turkish and English, each item with a short explanation that opens when the item is clicked on the site). Edit it in the browser at http://localhost:8000/_edit/ while `serve.py` runs: saving writes `site-text.json` and rebuilds those pages and the `content.*` keys in `locales/en` and `locales/tr` (`sitetext.py`). The editor only answers on this computer and is not part of `site/`, so it is never published. Running `python3 sitetext.py` does the same rebuild from the file. Run it after editing anything in `locales/tr/` too, so the Turkish HTML picks it up (see Text).
+The text of the Mission, Values (with Operating Principles), Takım, Podcast, Writing and Join Us pages lives in `site-text.json` (Turkish and English, each item with a short explanation that opens when the item is clicked on the site). Edit it in the browser at http://localhost:8000/_edit/ while `serve.py` runs: saving writes `site-text.json` and rebuilds those pages and the `content.*` keys in `locales/en` and `locales/tr` (`sitetext.py`). The editor only answers on this computer and is not part of `site/`, so it is never published. Running `python3 sitetext.py` does the same rebuild from the file. Run it after editing anything in `locales/tr/` too, so the Turkish HTML picks it up (see Text).
 
 ## Text
 
 The site is Turkish and English only, Turkish by default (`DEFAULT_LANG` in `static/i18n.js` and `sitetext.py`); a visitor's choice is kept in the `lang` cookie. The pages' HTML is written in Turkish by `sitetext.py` from `locales/tr/`, so a page reads right before the translations load and without JavaScript; choosing English swaps in `locales/en/`. Strings missing in Turkish fall back to English. Where our text lives:
 - Home slogan: `home.tagline` in `common.json`
-- Mission, Values, Operating Principles, Projects, Writing, Join Us: generated from `site-text.json` (see above) into `mission.*`, `values.list.*`, `values.principles.*`, `projects.*`, `writing.*`, `join.*` and the headings in `content.json`; explanations use the item key plus `.desc`
+- Mission, Values, Operating Principles, Takım, Podcast, Writing, Join Us: generated from `site-text.json` (see above) into `mission.*`, `values.list.*`, `values.principles.*`, `takim.*`, `podcast.*`, `writing.*`, `join.*` and the headings in `content.json`; explanations use the item key plus `.desc`
 
 The page `<meta>` descriptions are the Turkish slogan. The other 25 languages of the original theme were removed (they are in the git history).
 

@@ -24,14 +24,14 @@
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Veroku">
-  <meta property="og:title" content="Yazılar | Veroku">
+  <meta property="og:title" content="Geriye Kalan | Veroku">
   <meta property="og:description" content="Şirketler yapay zekâyı satın aldı, değeri hâlâ bekliyor. Eksik parça yazılım değil; insan.">
   <meta property="og:url" content="https:&#x2f;&#x2f;veroku.net&#x2f;writing&#x2f;geriye-kalan&#x2f;">
   
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Yazılar | Veroku">
+  <meta name="twitter:title" content="Geriye Kalan | Veroku">
   <meta name="twitter:description" content="Şirketler yapay zekâyı satın aldı, değeri hâlâ bekliyor. Eksik parça yazılım değil; insan.">
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="/static/favicon/favicon.ico">
   <link rel="icon" type="image/svg+xml" sizes="any" href="/static/favicon/square.svg">
@@ -74,7 +74,11 @@
           <div class="menu-link-group">
             <a class="nav-link" href="/purpose/" data-i18n="common.nav.purpose">Misyon</a>
             <a class="nav-link" href="/values/" data-i18n="common.nav.values">Değerler</a>
-            <a class="nav-link" href="/projects/" data-i18n="common.nav.projects">Projeler</a>
+            <button class="nav-link nav-link--toggle" type="button" aria-expanded="false" aria-controls="site-menu-projects" data-submenu-toggle data-i18n="common.nav.projects">Projeler</button>
+            <div class="menu-sublinks" id="site-menu-projects" hidden>
+              <a class="nav-link" href="/takim/" data-i18n="common.nav.takim">Takım</a>
+            </div>
+            <a class="nav-link" href="/podcast/" data-i18n="common.nav.podcast">Podcast</a>
             <a class="nav-link" href="/writing/" data-i18n="common.nav.writing">Yazılar</a>
             <a class="nav-link" href="/join/" data-i18n="common.nav.joinUs">Bize Katıl</a>
           </div>

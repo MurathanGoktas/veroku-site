@@ -128,25 +128,75 @@
       }
     ]
   },
-  "projects": {
+  "takim": {
     "heading": {
-      "tr": "Projelerimiz",
-      "en": "Our Projects"
+      "tr": "Takım",
+      "en": "Takım"
     },
     "items": [
       {
-        "id": "takim",
-        "tr": "Takım: şirketin dijital çalışanları için bir platform.",
-        "en": "Takım: a platform for a company's digital employees.",
-        "desc_tr": "Takım, her biri bir işten sorumlu yapay zekâ ajanlarını tek panelde toplar: sipariş, depo, mağaza, müşteri hizmetleri, yazılım. Ajanlar şirketin kendi verisini okur; bir şeyi değiştirecekleri her adımı sohbette onaya sunar. Bağlantılar, şifre kasası, modeller ve güvenlik kuralları şirketin elinde kalır. Kendi şirketimizde her gün kullanıyoruz.",
-        "desc_en": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software. The agents read the company's own data, and every step that would change something comes to the chat for approval. Connections, the secret vault, models and security rules stay in the company's hands. We use it every day in our own company."
+        "id": "what",
+        "tr": "Şirketin dijital çalışanları için bir platform.",
+        "en": "A platform for a company's digital employees.",
+        "desc_tr": "",
+        "desc_en": ""
       },
       {
-        "id": "podcast",
-        "tr": "Podcast: yapay zekâyla değişen işi konuştuğumuz bir yayın.",
-        "en": "Podcast: a show about work as AI changes it.",
-        "desc_tr": "Şirketlerin, ekiplerin ve insanların bilişsel otomasyon dönüşümünü nasıl yaşadığını konuşuyoruz: ne işe yarıyor, nerede zorlanılıyor, insana ne kalıyor. Bölümleri yakında burada paylaşacağız.",
-        "desc_en": "We talk about how companies, teams and people live through the cognitive automation transformation: what works, where it gets hard, and what remains for people. We'll share the episodes here soon."
+        "id": "panel",
+        "tr": "Takım, her biri bir işten sorumlu yapay zekâ ajanlarını tek panelde toplar: sipariş, depo, mağaza, müşteri hizmetleri, yazılım.",
+        "en": "Takım brings AI agents together in one panel, each responsible for one job: orders, warehouse, stores, customer service, software.",
+        "desc_tr": "",
+        "desc_en": ""
+      },
+      {
+        "id": "approval",
+        "tr": "Ajanlar şirketin kendi verisini okur; bir şeyi değiştirecekleri her adımı sohbette onaya sunar.",
+        "en": "The agents read the company's own data, and every step that would change something comes to the chat for approval.",
+        "desc_tr": "",
+        "desc_en": ""
+      },
+      {
+        "id": "control",
+        "tr": "Bağlantılar, şifre kasası, modeller ve güvenlik kuralları şirketin elinde kalır.",
+        "en": "Connections, the secret vault, models and security rules stay in the company's hands.",
+        "desc_tr": "",
+        "desc_en": ""
+      },
+      {
+        "id": "own",
+        "tr": "Kendi şirketimizde her gün kullanıyoruz.",
+        "en": "We use it every day in our own company.",
+        "desc_tr": "",
+        "desc_en": ""
+      }
+    ]
+  },
+  "podcast": {
+    "heading": {
+      "tr": "Podcast",
+      "en": "Podcast"
+    },
+    "items": [
+      {
+        "id": "what",
+        "tr": "Yapay zekâyla değişen işi konuştuğumuz bir yayın.",
+        "en": "A show about work as AI changes it.",
+        "desc_tr": "",
+        "desc_en": ""
+      },
+      {
+        "id": "about",
+        "tr": "Şirketlerin, ekiplerin ve insanların bilişsel otomasyon dönüşümünü nasıl yaşadığını konuşuyoruz: ne işe yarıyor, nerede zorlanılıyor, insana ne kalıyor.",
+        "en": "We talk about how companies, teams and people live through the cognitive automation transformation: what works, where it gets hard, and what remains for people.",
+        "desc_tr": "",
+        "desc_en": ""
+      },
+      {
+        "id": "soon",
+        "tr": "Bölümleri yakında burada paylaşacağız.",
+        "en": "We'll share the episodes here soon.",
+        "desc_tr": "",
+        "desc_en": ""
       }
     ]
   },

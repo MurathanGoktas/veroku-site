@@ -21,7 +21,15 @@
   },
   "nav.projects": {
     "message": "Projects",
-    "context": "Navigation link to projects page"
+    "context": "Menu item that opens the list of projects under it (not a link)"
+  },
+  "nav.takim": {
+    "message": "Takım",
+    "context": "Menu link to the Takım page (product name, do not translate)"
+  },
+  "nav.podcast": {
+    "message": "Podcast",
+    "context": "Menu link to the podcast page"
   },
   "nav.writing": {
     "message": "Writing",
@@ -86,10 +94,6 @@
   "aria.values": {
     "message": "Veroku values",
     "context": "Aria-label for the values page"
-  },
-  "aria.projects": {
-    "message": "Veroku projects",
-    "context": "Aria-label for the projects page"
   },
   "aria.writing": {
     "message": "Veroku writing",
