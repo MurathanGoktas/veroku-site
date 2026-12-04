@@ -11,6 +11,7 @@ Turkish string is missing). i18n.js swaps in English when a visitor picks it.
 
 Usage: python3 sitetext.py      (serve.py's editor at /_edit/ also calls build())
 """
+import hashlib
 import html
 import json
 import pathlib
@@ -202,8 +203,28 @@ def load_strings(lang):
     return out
 
 
+VERSIONED = ("styles.css", "i18n.js", "script.js")  # under site/static/, loaded by every page
+
+
+def asset_version():
+    """One short stamp for the styles, the scripts and the text files together.
+
+    GitHub Pages lets a browser keep each of them for ten minutes, so right after a publish a
+    visitor could get the new page with the old script, styles or text. Every page asks for
+    them with ?v=<stamp> (and i18n.js asks for the locale files with the stamp it was loaded
+    with), so a publish that changes any of them changes the address and the old copy is
+    never used."""
+    digest = hashlib.sha256()
+    files = [SITE / "static" / name for name in VERSIONED] + sorted((SITE / "locales").rglob("*.json"))
+    for path in files:
+        digest.update(path.name.encode() + b"\0" + path.read_bytes() + b"\0")
+    return digest.hexdigest()[:10]
+
+
 def localize_pages():
     """Write the default language into every page: text, aria-labels, titles, <html lang>."""
+    version = asset_version()
+    versioned = re.compile(r'(/static/(?:' + "|".join(re.escape(n) for n in VERSIONED) + r'))(?:\?v=[0-9a-f]+)?"')
     strings = {**load_strings("en"), **load_strings(DEFAULT_LANG)}
     attr = lambda text: html.escape(text, quote=True)
 
@@ -231,6 +252,7 @@ def localize_pages():
             page = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"',
                           lambda m: m.group(1) + attr(full) + '"', page)
         page = re.sub(r'(<span class="lang-current">)[^<]*', lambda m: m.group(1) + DEFAULT_LANG.upper(), page)
+        page = versioned.sub(lambda m: f'{m.group(1)}?v={version}"', page)
         if page != original:
             path.write_text(page)
 

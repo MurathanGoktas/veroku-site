@@ -65,6 +65,16 @@
     return message;
   }
 
+  // The pages load this file as i18n.js?v=<stamp> (written by sitetext.py, new
+  // whenever a style, script or text file changes). The text files are asked
+  // for with the same stamp, so a browser never pairs a new page with text it
+  // kept from before the last publish.
+  var ASSET_VERSION = (function() {
+    var script = document.currentScript || document.querySelector('script[src*="/static/i18n.js"]');
+    var match = script && /[?&]v=([0-9a-f]+)/.exec(script.getAttribute('src') || '');
+    return match ? '?v=' + match[1] : '';
+  })();
+
   // Load a namespace for a language
   function loadNamespace(lang, ns) {
     var key = lang + ':' + ns;
@@ -72,7 +82,7 @@
       return Promise.resolve();
     }
     
-    return fetch('/locales/' + lang + '/' + ns + '.json')
+    return fetch('/locales/' + lang + '/' + ns + '.json' + ASSET_VERSION)
       .then(function(res) {
         if (!res.ok) throw new Error('Not found');
         return res.json();
